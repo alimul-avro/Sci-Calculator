@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="language-select">
+    <select id="language">
+      <option value="en">English</option>
+      <option value="bn">বাংলা</option>
+    </select>
+  </div>
+
+  <h1 id="title">Scientific Calculator</h1>
+
+  <div class="calculator">
+    <input type="text" id="display" readonly />
+
+    <div class="buttons">
+      <!-- Basic numbers -->
+      <button class="btn number">7</button>
+      <button class="btn number">8</button>
+      <button class="btn number">9</button>
+      <button class="btn operator">/</button>
+
+      <button class="btn number">4</button>
+      <button class="btn number">5</button>
+      <button class="btn number">6</button>
+      <button class="btn operator">*</button>
+
+      <button class="btn number">1</button>
+      <button class="btn number">2</button>
+      <button class="btn number">3</button>
+      <button class="btn operator">-</button>
+
+      <button class="btn number">0</button>
+      <button class="btn" id="decimal">.</button>
+      <button class="btn" id="equals">=</button>
+      <button class="btn operator">+</button>
+
+      <!-- Scientific functions -->
+      <button class="btn func" data-func="sqrt">√</button>
+      <button class="btn func" data-func="pow">xʸ</button>
+      <button class="btn func" data-func="sin">sin</button>
+      <button class="btn func" data-func="cos">cos</button>
+      <button class="btn func" data-func="tan">tan</button>
+      <button class="btn func" data-func="log">log</button>
+      <button class="btn func" data-func="fact">!</button>
+
+      <button class="btn" id="clear">Clear</button>
+      <button class="btn" id="backspace">←</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
