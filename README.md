@@ -12,6 +12,14 @@
 
 ---
 
+<!-- tour:start (made from the release notes and the tour on alimul-avro.github.io, so edit it there) -->
+## Try it live
+
+Powers, roots, logs and trigonometry. **[Open Scientific Calculator](https://alimul-avro.github.io/scientific-calculator/)**. It is free and runs in your browser.
+
+<a href="https://alimul-avro.github.io/scientific-calculator/"><img src="https://alimul-avro.github.io/home/img/tool-scientific-calculator.webp" width="560" alt="Scientific Calculator" /></a>
+<!-- tour:end -->
+
 ## Quick Start
 
 Open `Sci Calculator/index.html` in any modern web browser.
